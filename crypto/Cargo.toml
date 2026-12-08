@@ -33,7 +33,7 @@ zeroize = "1.9"
 
 # Android / JVM: uniffi bindings.
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
-uniffi = "0.32.2"
+uniffi = "0.33.0"
 
 # Browser: wasm-bindgen bindings; OpenMLS "js" feature = getrandom via crypto.getRandomValues + web-time.
 [target.'cfg(target_arch = "wasm32")'.dependencies]
