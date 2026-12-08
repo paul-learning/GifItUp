@@ -7,7 +7,7 @@ androidx-activity = "1.13.0"
 # Navigation and ViewModel for the shared UI (ADR-0013); lifecycle matches what Compose Multiplatform 1.12 already brings.
 androidx-navigation = "2.10.0"
 androidx-lifecycle = "2.11.0"
-kotlinx-serialization = "1.12.0"
+kotlinx-serialization = "1.13.0"
 ktor = "3.6.1"
 logback = "1.6.6"
 # The version of the dev CLI's no-op slf4j provider (#79 PR B). It pulls slf4j-api to the same version in the CLI only;
@@ -27,7 +27,7 @@ jna = "5.19.1"
 androidx-test-runner = "1.7.0"
 androidx-test-junit = "1.3.0"
 # SPIKE (#4): Kotlin/Wasm interop with the wasm-bindgen crypto module.
-kotlinx-browser = "0.5.0"
+kotlinx-browser = "0.6.1"
 kotlinx-coroutines = "1.11.0"
 # npm package pinned through a yarn resolution in the root build.gradle.kts (ws advisory; Ktor 3.6.0 declares 8.20.1).
 npm-ws = "8.22.0"
